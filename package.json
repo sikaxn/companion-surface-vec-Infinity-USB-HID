@@ -1,0 +1,30 @@
+{
+  "name": "companion-surface-vec-infinity-usb-hid",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/main.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/REPLACE_ME/companion-surface-vec-infinity-usb-hid.git"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsc -p tsconfig.build.json --watch",
+    "test": "npm run build && node --test",
+    "package": "npm run build && companion-surface-build"
+  },
+  "engines": {
+    "node": "^22.21.0"
+  },
+  "dependencies": {
+    "@companion-surface/base": "~1.1.0",
+    "node-hid": "^3.3.0"
+  },
+  "devDependencies": {
+    "@companion-module/tools": "^2.8.0",
+    "@types/node": "^22.19.15",
+    "typescript": "~5.9.3"
+  }
+}

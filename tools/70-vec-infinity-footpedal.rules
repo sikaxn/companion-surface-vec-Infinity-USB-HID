@@ -1,0 +1,2 @@
+# VEC Infinity USB Footpedal (05F3:00FF)
+KERNEL=="hidraw*", ATTRS{idVendor}=="05f3", ATTRS{idProduct}=="00ff", MODE="0660", GROUP="input", TAG+="uaccess"
